@@ -1,4 +1,3 @@
-````markdown
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B8A,100:82B1FF&height=170&section=header&text=Pranaya%20Khadka&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Machine%20Learning%20Developer&descAlignY=58&descSize=18" alt="Pranaya Khadka — Machine Learning Developer" />
 
 <div align="center">
@@ -82,4 +81,3 @@ Linear algebra, probability, and optimization are the foundations I keep returni
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:82B1FF,100:FF6B8A&height=100&section=footer" alt="" />
-````
